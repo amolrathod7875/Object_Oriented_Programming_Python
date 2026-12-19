@@ -24,7 +24,7 @@
 |   1 | E-commerce Cart Pricing               | Intermediate | ✅ Done        |
 |   2 | University Course Enrollment          | Intermediate | ✅ Done        |
 |   3 | Digital Wallet Transfers              | Intermediate | ✅ Done        |
-|   4 | Vehicle Rental Pricing Engine         | Intermediate | ☐ Not started |
+| 4 | Vehicle Rental Pricing Engine         | Intermediate  | ✅ Done        |
 |   5 | Notification Channels                 | Intermediate | ☐ Not started |
 |   6 | Cinema Seat Booking                   | Intermediate | ☐ Not started |
 |   7 | Expense Splitting for Friends         | Intermediate | ☐ Not started |
@@ -134,15 +134,15 @@ Build robust business objects and enforce invariants.
 
 **Tasks**
 
-- [ ] Create a Vehicle base class with id and daily_rate; derive Car, Bike and Truck.
-- [ ] Each subclass implements rental_cost(days) with a type-specific fee rule you document.
-- [ ] Build a RentalService that accepts a mixed Vehicle list and prints quotations.
+- [X] Create a Vehicle base class with id and daily_rate; derive Car, Bike and Truck.
+- [X] Each subclass implements rental_cost(days) with a type-specific fee rule you document.
+- [X] Build a RentalService that accepts a mixed Vehicle list and prints quotations.
 
 **Pass checks**
 
-- [ ] Every vehicle computes cost through the same rental_cost(days) call.
-- [ ] days=0 and a negative rate are rejected.
-- [ ] At least two subclasses produce different prices for the same rate and duration.
+- [X] Every vehicle computes cost through the same rental_cost(days) call.
+- [X] days=0 and a negative rate are rejected.
+- [X] At least two subclasses produce different prices for the same rate and duration.
 
 **Interview reflection:** How does method overriding differ from overloading in Python?
 
